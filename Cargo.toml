@@ -17,7 +17,7 @@ exclude = ["specs/", "tests/fixtures/", ".specify/", ".claude/"]
 [dependencies]
 anyhow = "1.0.102"
 axum = { version = "0.8.9", optional = true }
-bollard = "0.21.0"
+bollard = "0.22.0"
 futures-util = "0.3.32"
 jsonwebtoken = { version = "11.0.0", features = ["rust_crypto"] }
 k8s-openapi = { version = "0.28.0", features = ["latest"], optional = true }
